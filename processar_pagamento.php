@@ -1,0 +1,1 @@
+<?php echo json_encode(['success'=>false, 'message'=>'Gateway não configurado corretamente.']); ?>
